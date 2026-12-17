@@ -1,0 +1,31 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Local configuration and secrets
+local.properties
+*.jks
+*.keystore
+secrets.properties
+.env
+
+# Android and Gradle build files
+.gradle/
+**/build/
+.idea/
+.DS_Store
+
+# Firebase service account credentials
+*-service-account*.json

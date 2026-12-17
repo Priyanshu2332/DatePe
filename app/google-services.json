@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "914351366777",
+    "project_id": "datepe-f2476",
+    "storage_bucket": "datepe-f2476.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:914351366777:android:9b9a872709adb8517f6aa8",
+        "android_client_info": {
+          "package_name": "com.datepe.photoanalyzer"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCzeDxd8VAirIap6SdpmwWNTPFWF2Su4Zg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
